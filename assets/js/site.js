@@ -528,3 +528,37 @@
     addEventListener("scroll", () => menu.classList.remove("open"), { passive: true });
   }
 })();
+
+/* ---------- tv static ---------- */
+(() => {
+  const old = document.querySelector(".grain");
+  if (!old) return;
+  const c = document.createElement("canvas");
+  c.className = "grain"; c.setAttribute("aria-hidden", "true");
+  old.replaceWith(c);
+  const g = c.getContext("2d");
+  const S = 2; // css px per static pixel
+  const frames = [];
+  let w = 0, h = 0;
+  const build = () => {
+    w = Math.ceil(innerWidth / S); h = Math.ceil(innerHeight / S);
+    c.width = w; c.height = h; frames.length = 0;
+    for (let f = 0; f < 6; f++) {
+      const img = g.createImageData(w, h), d = img.data;
+      for (let i = 0; i < d.length; i += 4) {
+        const v = Math.random() * 255 | 0;
+        d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255;
+      }
+      frames.push(img);
+    }
+  };
+  build();
+  let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(build, 200); });
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { g.putImageData(frames[0], 0, 0); return; }
+  let i = 0, last = 0;
+  const tick = (now) => {
+    if (now - last > 1000 / 24) { g.putImageData(frames[i = (i + 1) % frames.length], 0, 0); last = now; }
+    requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+})();
