@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cuanto — a countdown that keeps you here</title>
+  <meta name="description" content="Cuanto is a countdown for iPhone that holds the dates you're waiting for, so you can stay in the day you're living.">
+  <meta name="theme-color" content="#0d0b0a">
+  <meta property="og:title" content="Cuanto: Countdown">
+  <meta property="og:description" content="Hold the future lightly. Live the day you're in.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='9' fill='none' stroke='%23f3efe7' stroke-width='1.6'/><circle cx='16' cy='6.5' r='2.2' fill='%23f3efe7'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-palette="ember">
+  <canvas id="field" aria-hidden="true"></canvas>
+  <canvas id="sparks" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <svg class="edge" aria-hidden="true"><path class="halo"/><path class="core"/></svg>
+
+  <header class="chrome">
+    <a class="mark" href="./" aria-label="Cuanto home"><i></i><i></i><i></i></a>
+    <nav>
+      <a href="inspiration/">Inspiration</a>
+      <a href="#get">Get it</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. The number -->
+    <section class="hero" data-hero>
+      <div data-reveal>
+        <div class="l"><div class="display count" aria-live="polite">6</div></div>
+        <div class="l"><div class="until">Days until</div></div>
+        <div class="l"><div class="title">Grandma's ninetieth birthday dinner</div></div>
+        <div class="l"><div class="when">&nbsp;</div></div>
+      </div>
+      <div class="tagline" data-reveal style="--d: 900ms">
+        <p class="l"><b>Cuanto</b> holds the dates you're waiting for, so you can stay in the day you're living.</p>
+        <a class="get l" href="https://apps.apple.com/app/id6843561004" data-appstore><span class="ring"></span>App Store</a>
+      </div>
+    </section>
+
+    <!-- 2. Disappear -->
+    <section class="stanza" data-palette="bone">
+      <h2 data-reveal>
+        <span class="l">Everything you</span>
+        <span class="l">don't need,</span>
+        <span class="l"><em>gone.</em></span>
+      </h2>
+      <div class="body" data-reveal style="--d: 400ms">
+        <p class="l">No menus. No badges. No feed to scroll. One number, one name, one color, filling the glass.</p>
+        <p class="l">When you're not looking at it, Cuanto isn't asking for anything.</p>
+      </div>
+      <div class="gone-list" data-reveal style="--d: 700ms">
+        <span class="l" style="--i:0">Menus</span>
+        <span class="l" style="--i:1">Accounts</span>
+        <span class="l" style="--i:2">Streaks</span>
+        <span class="l" style="--i:3">Ads</span>
+        <span class="l" style="--i:4">Tracking</span>
+        <span class="l" style="--i:5">Close buttons</span>
+        <span class="l keep" style="--i:6">The day</span>
+      </div>
+    </section>
+
+    <!-- 3. Anticipate -->
+    <section class="stanza right" data-palette="violet">
+      <h2 data-reveal>
+        <span class="l">The future,</span>
+        <span class="l">held <em>lightly.</em></span>
+      </h2>
+      <div class="body" data-reveal style="--d: 400ms">
+        <p class="l">Waiting can steal the present. Cuanto takes the waiting off your mind and keeps it in one quiet place, so the hours between now and then are yours again.</p>
+        <p class="l">Count toward the day. Live inside this one.</p>
+      </div>
+    </section>
+
+    <!-- 4. Gestures -->
+    <section class="gestures" data-palette="tide">
+      <div class="gesture">
+        <div class="n">01 — Wheel</div>
+        <h3>Dates on a turning rim</h3>
+        <p>Your dates ride a slow wheel. The nearest one rises to the top. The rest wait their turn, spaced by the days between them.</p>
+      </div>
+      <div class="gesture">
+        <div class="n">02 — Turn</div>
+        <h3>Three turns to keep it</h3>
+        <p>Name a date, then turn the dial. Light traces the edge of your screen until the loop closes and the day is held. Turn it back to let it go.</p>
+      </div>
+      <div class="gesture">
+        <div class="n">03 — Water</div>
+        <h3>Color that breathes</h3>
+        <p>Every date has its own color, moving like bodies in water. It gathers slowly when you open it. Nothing pops. Nothing flashes.</p>
+      </div>
+    </section>
+
+    <!-- 5. Device -->
+    <section class="device-wrap" data-palette="forest">
+      <div class="phone" aria-label="Cuanto on iPhone">
+        <div class="blob a"></div><div class="blob b"></div><div class="blob c"></div>
+        <div class="island"></div>
+        <div class="screen">
+          <div class="display">47</div>
+          <div class="until">Days until</div>
+          <div class="t">Half marathon</div>
+          <div class="d">Jan 22 2027</div>
+        </div>
+        <div class="dial"></div>
+        <div class="home"></div>
+      </div>
+      <div>
+        <h2 class="stanza-h" data-reveal style="margin:0;font-weight:300;font-size:clamp(34px,4.4vw,68px);line-height:1.04;letter-spacing:-.03em">
+          <span class="l">A big number.</span>
+          <span class="l">A little grain.</span>
+          <span class="l">A lot of quiet.</span>
+        </h2>
+        <div class="body" data-reveal style="--d: 400ms;margin-top:2.2em;max-width:26em;color:var(--bone-dim);font-size:18px">
+          <p class="l" style="margin:0 0 1em">Cuanto is made from light, texture and type, and very little else. The interface steps back so the date can step forward.</p>
+          <p class="l" style="margin:0">Your dates stay on your iPhone. There is no account to make and nothing to sign in to.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Today -->
+    <section class="today" id="get" data-palette="dusk">
+      <div class="eyebrow" data-reveal><span class="l">Left of today</span></div>
+      <div class="display clock l" data-today data-reveal style="margin-top:.3em">0:00:00</div>
+      <p class="caption" data-reveal>
+        <span class="l">This day is already moving.</span>
+        <span class="l dim">Put the future somewhere safe, and spend it here.</span>
+      </p>
+      <a class="get" href="https://apps.apple.com/app/id6843561004" data-appstore><span class="ring"></span>Download on the App Store</a>
+    </section>
+  </main>
+
+  <footer>
+    <span>Cuanto · 2026</span>
+    <nav>
+      <a href="inspiration/">Inspiration</a>
+      <a href="privacy/">Privacy</a>
+    </nav>
+  </footer>
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
