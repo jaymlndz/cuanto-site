@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Cuanto — the future held, the present lived</title>
+  <title>Cuanto — time, observed</title>
   <meta name="description" content="Cuanto is a countdown for iPhone. It holds the dates you're moving toward so you can stand fully in the day you're living.">
   <meta name="theme-color" content="#efeeea">
-  <meta property="og:title" content="Cuanto — the future held, the present lived">
+  <meta property="og:title" content="Cuanto — time, observed">
   <meta property="og:description" content="Cuanto is a countdown for iPhone. It holds the dates you're moving toward so you can stand fully in the day you're living.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23efeeea'/><circle cx='16' cy='16' r='10' fill='none' stroke='%23141312' stroke-width='2'/><circle cx='16' cy='16' r='3' fill='%23b3211b'/><path d='M16 2v28' stroke='%23141312' stroke-width='1.4'/></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23efeeea'/><circle cx='16' cy='16' r='10' fill='none' stroke='%23161514' stroke-width='1.6'/><circle cx='16' cy='16' r='3' fill='%23161514'/><path d='M16 2v28' stroke='%23161514' stroke-width='1.2'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css?v=3">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=4">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -22,121 +22,74 @@
     <a class="wordmark" href="./" aria-label="Cuanto home"><svg class="sigil-mark" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8"/><path d="M10 0v20"/><circle class="dot" cx="10" cy="10" r="2.6"/></svg>Cuanto</a>
     <span class="coord" data-coord></span>
     <nav>
-      <a href="inspiration/">Inspiration</a>
+      <a href="inspiration/">Notes</a>
       <a href="privacy/">Privacy</a>
-      <a href="#get">Get</a>
     </nav>
   </header>
 
   <main>
-    <!-- I. You are a point in time -->
-    <section class="hero" data-hero>
-      <h1 class="headline" data-reveal>
-        <span class="l row">The future <i class="rule-line"></i> held</span>
-        <span class="l row">The present <i class="rule-line"></i> <span class="red">lived</span></span>
-      </h1>
-      <div class="count-block" data-reveal style="--d:500ms">
-        <div class="l"><span class="count reg" aria-live="polite">47</span></div>
-        <div class="l label until">Days until</div>
-        <div class="l title">Half marathon</div>
-        <div class="l mono when">&nbsp;</div>
+    <section class="hero">
+      <div class="head mono soft" data-reveal><span class="l">Specimen 01 · The flow of time</span><span class="l" style="--i:1">Live</span></div>
+      <div class="specimen"><div class="fig" data-fig="flow" aria-label="A wheel of dates turning: the oldest rise from below, crest at the top, then pass the viewer."></div></div>
+      <div class="readout" data-readout data-reveal style="--d:600ms">
+        <span class="count reg l">47</span>
+        <div class="what l"><div class="mono soft"><span class="swatch"></span>Days until</div><div class="title">Half marathon</div><div class="mono soft when">&nbsp;</div></div>
+        <a class="get l" href="https://apps.apple.com/app/id6843561004" data-appstore><span class="dial"></span>App Store</a>
       </div>
-      <div class="arc" data-arc></div>
-      <div class="foot" data-reveal style="--d:900ms">
-        <div class="l figno">Fig. 01<br>The subject, in time</div>
-        <div class="l ruled">
-          <span>Time is a distance. Cuanto measures it so you</span>
-          <span>don't have to. The date is held. The day is yours.</span>
-          <span>Count toward the date. Live inside this day.</span>
+    </section>
+
+    <section class="catalogue">
+      <div class="label-row mono soft" data-reveal><span class="l">Catalogue</span><span class="l">04 specimens</span></div>
+      <div class="grid">
+        <div class="item" data-reveal>
+          <div class="specimen l"><span class="tag">Spec. 02</span><div class="fig" data-fig="field" aria-hidden="true"></div></div>
+          <div class="caption l"><span class="mono soft">02</span><p class="entry-title">The subject</p><p class="entry-line">Technology, under the skin.</p></div>
         </div>
-        <a class="get l" href="https://apps.apple.com/app/id6843561004" data-appstore><span class="dial"></span><span class="t">Download on the<br>App Store</span></a>
-      </div>
-    </section>
-
-    <!-- II. Under the skin -->
-    <section class="plate">
-      <div class="fig" data-fig="field" aria-hidden="true"></div>
-      <div class="copy" data-reveal>
-        <div class="l figno">Fig. 02 — Technology under the skin</div>
-        <h2 class="headline">
-          <span class="l">Felt,</span>
-          <span class="l">not <span class="red">watched.</span></span>
-        </h2>
-        <p class="l">The best technology isn't something you stare into. It sits under the skin, a quiet signal you feel instead of scroll.</p>
-        <p class="l"><b>Cuanto holds your dates so your mind can let go of them.</b> Open it, feel the distance, close it, and go live the day.</p>
-      </div>
-    </section>
-
-    <!-- III. Capsules -->
-    <section class="capsules">
-      <div class="head" data-reveal>
-        <div>
-          <div class="l figno">Fig. 03 — One day, one capsule</div>
-          <h2 class="headline">
-            <span class="l">Days are</span>
-            <span class="l">capsules.</span>
-          </h2>
+        <div class="item" data-reveal>
+          <div class="specimen l"><span class="tag">Spec. 03</span><div class="fig" data-fig="tower" aria-hidden="true"></div></div>
+          <div class="caption l"><span class="mono soft">03</span><p class="entry-title">A day</p><p class="entry-line">One capsule. Lived once.</p></div>
         </div>
-        <p class="l">Each day is a self-contained unit you get to live in. They plug into the spine of your life, one at a time. Cuanto counts them out, then leaves you in today's.</p>
-      </div>
-      <div class="tower" data-tower aria-hidden="true"></div>
-      <div class="tower-legend mono">
-        <span class="p"><i></i>Lived</span>
-        <span class="n"><i></i>Today</span>
-        <span class="g"><i></i>The date</span>
-        <span class="red" data-tower-caption></span>
-      </div>
-    </section>
-
-    <!-- IV. The instrument -->
-    <section class="plate dark flip">
-      <div class="copy" data-reveal>
-        <div class="l figno">Fig. 04 — The instrument</div>
-        <h2 class="headline">
-          <span class="l">Nothing</span>
-          <span class="l">extra.</span>
-        </h2>
-        <p class="l">One number. One name. A body of color that moves like something alive in water. A dial you turn three times to keep a date, while light traces the edge of the glass until the loop closes.</p>
-        <p class="l"><b>No menus, no feed, no account.</b> Everything you don't need, gone.</p>
-      </div>
-      <div class="fig" data-fig="device" aria-hidden="true"></div>
-    </section>
-
-    <!-- V. Time-circuit -->
-    <section class="plate">
-      <div class="fig" data-date-sigil aria-hidden="true"></div>
-      <div class="copy" data-reveal>
-        <div class="l figno">Fig. 05 — The time-circuit</div>
-        <h2 class="headline">
-          <span class="l">A date is</span>
-          <span class="l">an <span class="red">intention.</span></span>
-        </h2>
-        <p class="l">Naming the day you're moving toward is a small act of will. It gives the hours between now and then a direction.</p>
-        <p class="l"><b>Set it once.</b> Then let the circuit run quietly in the background while you do the work of today.</p>
+        <div class="item" data-reveal>
+          <div class="specimen l"><span class="tag">Spec. 04</span><div class="fig" data-fig="device" aria-hidden="true"></div></div>
+          <div class="caption l"><span class="mono soft">04</span><p class="entry-title">The instrument</p><p class="entry-line">One number. No color of its own.</p></div>
+        </div>
+        <div class="item" data-reveal>
+          <div class="specimen l"><span class="tag">Spec. 05</span><div class="fig" data-fig="sigil" data-seed="intention" aria-hidden="true"></div></div>
+          <div class="caption l"><span class="mono soft">05</span><p class="entry-title">An intention</p><p class="entry-line">A date, drawn as a sigil.</p></div>
+        </div>
       </div>
     </section>
 
-    <!-- VI. Today -->
-    <section class="today" id="get">
-      <div class="figno" data-reveal><span class="l">Fig. 06 — Left of today</span></div>
-      <div class="clock" data-today>0:00:00</div>
-      <p class="caption" data-reveal>
-        <span class="l">This day is already moving.</span>
-        <span class="l red">Put the future somewhere safe. Spend this.</span>
-      </p>
-      <a class="get" href="https://apps.apple.com/app/id6843561004" data-appstore><span class="dial"></span><span class="t">Download on the<br>App Store</span></a>
+    <section class="redacted" data-reveal>
+      <div class="mono soft l">Removed from the instrument</div>
+      <div class="list l">
+        <span class="bar" style="width:90px"><span>Menus</span></span>
+        <span class="bar" style="width:120px"><span>Accounts</span></span>
+        <span class="bar" style="width:70px"><span>Feeds</span></span>
+        <span class="bar" style="width:104px"><span>Badges</span></span>
+        <span class="bar" style="width:60px"><span>Ads</span></span>
+        <span class="bar" style="width:132px"><span>Tracking</span></span>
+        <span class="bar" style="width:96px"><span>Close buttons</span></span>
+      </div>
+      <div class="kept mono l"><span class="swatch"></span>Kept: the day</div>
+    </section>
+
+    <section class="today" id="get" data-reveal>
+      <div class="mono soft l">Left of today</div>
+      <div class="clock l" data-today>0:00:00</div>
+      <a class="get l" href="https://apps.apple.com/app/id6843561004" data-appstore><span class="dial"></span>App Store</a>
     </section>
   </main>
 
   <footer class="mono">
-    <span>Cuanto: Countdown · for iPhone · MMXXVI</span>
+    <span>File CU-26 · Cuanto: Countdown · iPhone</span>
     <nav>
       <a href="./">Index</a>
-      <a href="inspiration/">Inspiration</a>
+      <a href="inspiration/">Notes</a>
       <a href="privacy/">Privacy</a>
     </nav>
   </footer>
 
-  <script src="assets/js/site.js?v=3"></script>
+  <script src="assets/js/site.js?v=4"></script>
 </body>
 </html>
