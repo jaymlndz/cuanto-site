@@ -192,3 +192,39 @@ svg .pop { opacity: 0; transition: opacity 1s var(--ease); transition-delay: 1s;
   .grain, .blob { animation: none; }
   [data-reveal] .l, svg .draw { transition-duration: .01s !important; transition-delay: 0s !important; }
 }
+
+/* ---------- splash ---------- */
+.splash { min-height: 100svh; display: grid; grid-template-rows: 1fr auto; padding: 8vh var(--x) 6vh; }
+.splash .screen { align-self: center; position: relative; isolation: isolate; padding-top: 60px; }
+.splash .num { font-size: clamp(150px, 26vw, 420px); }
+.splash .label { font-size: clamp(13px, 1.4vw, 20px); margin-top: 18px; }
+.splash .title { font-size: clamp(26px, 3.4vw, 54px); }
+.splash .date { font-size: clamp(15px, 1.6vw, 24px); }
+.splash .blob { width: min(44vw, 600px); left: 4vw; top: -6%; filter: blur(clamp(30px, 5vw, 70px)); }
+.splash .ghost { font-size: clamp(70px, 10vw, 170px); left: 16vw; top: -4vh; }
+.splash .foot { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; }
+.splash h1 { font-size: clamp(30px, 3.6vw, 56px); letter-spacing: -.03em; }
+.splash h1 span { color: var(--gray); }
+.splash .soon { font-size: 15px; color: var(--ink-2); }
+.links { display: flex; gap: 22px; margin-top: 10px; font-size: 13px; color: var(--gray); }
+.links a:hover { color: var(--ink); }
+.back { position: fixed; z-index: 40; top: 4vh; left: var(--x); font-size: 13px; color: var(--gray); }
+.back:hover { color: var(--ink); }
+
+/* ---------- about: the diagrams, nothing else ---------- */
+.gallery { padding: 20vh var(--x) 24vh; display: grid; grid-template-columns: repeat(12, 1fr); row-gap: 16vh; }
+.gallery .fig { aspect-ratio: 1; }
+.gallery .fig svg, .gallery .fig canvas { width: 100%; height: 100%; display: block; overflow: visible; }
+.gallery .g1 { grid-column: 2 / span 5; aspect-ratio: 5 / 4; }
+.gallery .g2 { grid-column: 9 / span 3; margin-top: 30vh; }
+.gallery .g3 { grid-column: 4 / span 3; }
+.gallery .g4 { grid-column: 8 / span 4; margin-top: 12vh; }
+.gallery .g5 { grid-column: 1 / span 3; margin-top: 8vh; }
+.gallery .g6 { grid-column: 6 / span 3; margin-top: 24vh; }
+.gallery .g7 { grid-column: 10 / span 3; }
+.gallery .g8 { grid-column: 3 / span 4; }
+@media (max-width: 700px) {
+  .gallery { grid-template-columns: 1fr; row-gap: 12vh; }
+  .gallery .fig { grid-column: 1 !important; margin-top: 0 !important; width: 76%; justify-self: center; }
+  .splash .blob { width: 70vw; }
+}

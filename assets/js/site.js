@@ -9,6 +9,7 @@
   const today0 = new Date(); today0.setHours(0, 0, 0, 0);
   const fmt = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric" });
   const root = document.documentElement;
+  const BARE = document.body.hasAttribute("data-bare"); // no labels anywhere
 
   /* The moments being anticipated, each with its own color. */
   // c = deep tone (rgb), l = light tone (hex) of each moment's body of color
@@ -31,6 +32,7 @@
     return n;
   };
   const txt = (parent, x, y, s, cls = "", anchor = "start") => {
+    if (BARE) return null;
     const t = el("text", { x, y, class: cls, "text-anchor": anchor }, parent);
     t.textContent = s; return t;
   };
@@ -63,6 +65,7 @@
     el("feDisplacementMap", { in: "SourceGraphic", in2: "n", scale: "3" }, f);
   };
   const leader = (g, x1, y1, x2, y2, label, anchor = "start") => {
+    if (BARE) return;
     el("line", { x1, y1, x2, y2, class: "ink thin draw" }, g);
     el("circle", { cx: x1, cy: y1, r: 3, class: "fill pop" }, g);
     txt(g, x2 + (anchor === "end" ? -8 : 8), y2 + 7, label, "pop", anchor);
@@ -146,6 +149,7 @@
       ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke();
     };
     const label = (x, y, s, align = "left", alpha = .7) => {
+      if (BARE) return;
       ctx.fillStyle = `rgba(${ink},${alpha})`;
       ctx.font = `9px "Geist Mono", ui-monospace, monospace`;
       const str = s.toUpperCase().split("").join(String.fromCharCode(8202));
@@ -224,6 +228,7 @@
         }
       }
 
+      if (!BARE) {
       // annotations
       const top = rim(0, Math.PI), bot = rim(0, 0.12 * Math.PI), front = proj(0, -.35, -1.5);
       line([top[0] + 8, top[1] - 4], [top[0] + 70, top[1] - 34], .5, false);
@@ -234,6 +239,7 @@
       const ax = proj(-.62, 0, 0);
       label(ax[0] - 8, ax[1] + 3, "Axis · now", "right", .55);
 
+      }
       // readout and the page's color follow the apex
       if (best) {
         const k = DATES.indexOf(best.date);
