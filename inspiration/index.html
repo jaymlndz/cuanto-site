@@ -4,98 +4,109 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Inspiration — Cuanto</title>
-  <meta name="description" content="The idea behind Cuanto, and the design philosophy it is built from.">
-  <meta name="theme-color" content="#0d0b0a">
-  <meta property="og:title" content="Cuanto: Countdown">
-  <meta property="og:description" content="Hold the future lightly. Live the day you're in.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='9' fill='none' stroke='%23f3efe7' stroke-width='1.6'/><circle cx='16' cy='6.5' r='2.2' fill='%23f3efe7'/></svg>">
+  <meta name="description" content="A philosophy of technology, and of time: why Cuanto exists and the rules it is built by.">
+  <meta name="theme-color" content="#e8e6e0">
+  <meta property="og:title" content="Inspiration — Cuanto">
+  <meta property="og:description" content="A philosophy of technology, and of time: why Cuanto exists and the rules it is built by.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23e8e6e0'/><circle cx='16' cy='16' r='10' fill='none' stroke='%23141312' stroke-width='2'/><circle cx='16' cy='16' r='3' fill='%23b3211b'/><path d='M16 2v28' stroke='%23141312' stroke-width='1.4'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/site.css">
 </head>
-<body data-palette="violet">
-  <canvas id="field" aria-hidden="true"></canvas>
-  <canvas id="sparks" aria-hidden="true"></canvas>
+<body>
   <div class="grain" aria-hidden="true"></div>
-  <svg class="edge" aria-hidden="true"><path class="halo"/><path class="core"/></svg>
+  <svg class="frame" aria-hidden="true"></svg>
 
   <header class="chrome">
-    <a class="mark" href="../" aria-label="Cuanto home"><i></i><i></i><i></i></a>
+    <a class="wordmark" href="../" aria-label="Cuanto home"><svg class="sigil-mark" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8"/><path d="M10 0v20"/><circle class="dot" cx="10" cy="10" r="2.6"/></svg>Cuanto</a>
+    <span class="coord" data-coord></span>
     <nav>
       <a href="../inspiration/" aria-current="page">Inspiration</a>
-      <a href="../#get">Get it</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../#get">Get</a>
     </nav>
   </header>
 
   <main>
-    <section class="page-head" data-palette="violet">
-      <div class="eyebrow" data-reveal><span class="l">Inspiration</span></div>
-      <h1 data-reveal>
-        <span class="l">After the screen,</span>
-        <span class="l">the moment.</span>
-      </h1>
-      <p class="lede" data-reveal style="--d: 500ms"><span class="l">Notes on why Cuanto exists, and the design philosophy it is built from.</span></p>
+    <section class="page-head">
+      <div data-reveal>
+        <div class="l figno">Inspiration · A philosophy of technology</div>
+        <h1 class="headline">
+          <span class="l">You are</span>
+          <span class="l">a point</span>
+          <span class="l"><span class="red">in time.</span></span>
+        </h1>
+        <p class="lede l">Notes on why Cuanto exists: how we think about technology, about time, and about the person standing in the middle of both.</p>
+      </div>
+      <div class="fig" data-fig="aura" aria-hidden="true"></div>
     </section>
 
-    <section class="essay">
-      <div class="part" data-palette="bone">
-        <div class="num" data-reveal><span class="l">01</span></div>
-        <div data-reveal>
-          <h2 class="l">We have been living one tab ahead of ourselves.</h2>
-          <p class="l">Most software wants you somewhere else. The next notification, the next week, the next thing to check. Waiting for something good becomes another way of not being here.</p>
-          <p class="l">Cuanto starts from a simple trade. <strong>Give the future one quiet place to live, and you get the present back.</strong> The date is held. You don't have to keep holding it.</p>
-        </div>
+    <section class="thesis">
+      <div class="num" data-reveal><span class="l reg">01</span></div>
+      <div data-reveal>
+        <div class="l figno">On the subject</div>
+        <h2 class="l">Time is not a line you're behind on. It is a place you stand.</h2>
+        <p class="l">Most software orients you toward what's next: the next alert, the next week, the next thing to check. You become a cursor, always one step ahead of your own body.</p>
+        <p class="l"><b>Cuanto turns that around.</b> The future gets one quiet place to live, and you get to stand fully in the present, at your own point on the curve.</p>
       </div>
-
-      <div class="part" data-palette="ember">
-        <div class="num" data-reveal><span class="l">02</span></div>
-        <div data-reveal>
-          <h2 class="l">Imagine a future past the gimmick.</h2>
-          <p class="l">Picture the far side of the digital age. Not chrome and glowing dashboards, but technology so settled into the body and the room that it no longer needs to announce itself. Metal and nerve grown together, then gone quiet.</p>
-          <p class="l">In that future, an interface is not a place you visit. <strong>It appears when you need it and dissolves when you don't.</strong> What remains is light, texture, and the thing that matters.</p>
-        </div>
-      </div>
-
-      <div class="part" data-palette="forest">
-        <div class="num" data-reveal><span class="l">03</span></div>
-        <div data-reveal>
-          <h2 class="l">Zen, and the hum of the machine.</h2>
-          <p class="l">Zen gives us emptiness as a material: the raked garden, the pause between sounds, the room with one flower in it. High cyber gives us the hum underneath: grain like signal noise, light that runs along edges, the sense of a living system just out of view.</p>
-          <p class="l">Cuanto sits where they meet. <strong>Stillness on the surface, a pulse beneath it.</strong></p>
-        </div>
-      </div>
-
-      <div class="part" data-palette="tide">
-        <div class="num" data-reveal><span class="l">04</span></div>
-        <div data-reveal>
-          <h2 class="l">Manifest the day.</h2>
-          <p class="l">A countdown is usually about the end point. We care more about the distance. Forty-seven days is not a gap to get through; it is forty-seven mornings to spend on purpose.</p>
-          <p class="l">So the number is large and the rest is soft. Look, feel the weight of the time, then put the phone down and go live it.</p>
-        </div>
-      </div>
+      <div class="fig" data-fig="section" aria-hidden="true"></div>
     </section>
 
-    <section class="principles" data-palette="dusk">
-      <div class="eyebrow" data-reveal><span class="l">Design philosophy</span></div>
-      <h2 data-reveal><span class="l">Seven rules we build by.</span></h2>
+    <section class="thesis">
+      <div class="num" data-reveal><span class="l reg">02</span></div>
+      <div data-reveal>
+        <div class="l figno">On technology</div>
+        <h2 class="l">Technology belongs under the skin, not in front of the face.</h2>
+        <p class="l">Picture the far side of the digital age. The screens and dashboards have done their work and gone quiet. Technology has moved inward, into the nerves and the room, until it no longer needs to announce itself.</p>
+        <p class="l"><b>An interface should appear when you need it and dissolve when you don't.</b> What's left is signal, texture, and the thing that matters.</p>
+      </div>
+      <div class="fig" data-fig="field" aria-hidden="true"></div>
+    </section>
+
+    <section class="thesis">
+      <div class="num" data-reveal><span class="l reg">03</span></div>
+      <div data-reveal>
+        <div class="l figno">On structure</div>
+        <h2 class="l">Build in capsules. Let them plug in, and let them go.</h2>
+        <p class="l">The Metabolist architects imagined cities that grew like organisms: a living core, with capsules that plug in, get lived in, and are replaced. We think about days the same way.</p>
+        <p class="l"><b>Each day is a capsule.</b> Complete on its own, connected to the spine of a life. Cuanto counts them so you can live inside one at a time.</p>
+      </div>
+      <div class="fig" data-fig="tower" aria-hidden="true"></div>
+    </section>
+
+    <section class="thesis">
+      <div class="num" data-reveal><span class="l reg">04</span></div>
+      <div data-reveal>
+        <div class="l figno">On intention</div>
+        <h2 class="l">Name the date. Then manifest the day.</h2>
+        <p class="l">A countdown is usually about the end point. We care more about the distance. Forty-seven days is not a gap to get through. It is forty-seven mornings to spend on purpose.</p>
+        <p class="l"><b>Life isn't happening to you; it reflects you.</b> The date is the sigil. The days are where the work happens.</p>
+      </div>
+      <div class="fig" data-fig="sigil" data-seed="manifest" data-label="The date as sigil" aria-hidden="true"></div>
+    </section>
+
+    <section class="legend">
+      <div data-reveal>
+        <div class="l figno">Legend</div>
+        <h2 class="headline"><span class="l">Seven rules we</span><span class="l">build by.</span></h2>
+      </div>
       <ol data-reveal>
-        <li class="l"><b>Disappear when not needed.</b><span>No permanent chrome. No close buttons. Controls rise when you reach for them and fade when you let go.</span></li>
-        <li class="l"><b>One thing at a time.</b><span>A single number, a single name, a single color. Attention is not split.</span></li>
-        <li class="l"><b>Light is the interface.</b><span>Edges glow to confirm. A line of light traces the screen to keep a date and unwinds to release it.</span></li>
-        <li class="l"><b>Move like water.</b><span>Color drifts and parts like bodies in water. Nothing flings, snaps or pops. Change gathers gradually.</span></li>
-        <li class="l"><b>Arrive from blur.</b><span>Words come into focus line by line, with rhythm, the way eyes adjust to a room.</span></li>
-        <li class="l"><b>Honest texture.</b><span>Grain and scintilla keep the glass alive. Surfaces feel made, not rendered.</span></li>
-        <li class="l"><b>Never interrupt.</b><span>No hitches, no delays, no waiting screens. Immersion is the feature.</span></li>
+        <li class="l"><span data-glyph="vanish"></span><div><b>Disappear when not needed</b><span>No permanent chrome. No close buttons. Controls rise when you reach for them and leave when you let go.</span></div></li>
+        <li class="l"><span data-glyph="one"></span><div><b>One thing at a time</b><span>A single number, a single name, a single color. Attention is never split.</span></div></li>
+        <li class="l"><span data-glyph="skin"></span><div><b>Under the skin</b><span>Felt, not watched. Haptics and light carry meaning so the screen can stay quiet.</span></div></li>
+        <li class="l"><span data-glyph="edge"></span><div><b>Light is the interface</b><span>A line of light traces the edge to keep a date, and unwinds to release it.</span></div></li>
+        <li class="l"><span data-glyph="water"></span><div><b>Move like a living thing</b><span>Color drifts and parts like bodies in water. Nothing flings, snaps or pops.</span></div></li>
+        <li class="l"><span data-glyph="focus"></span><div><b>Arrive into focus</b><span>Words register line by line, the way eyes adjust to a room.</span></div></li>
+        <li class="l"><span data-glyph="flow"></span><div><b>Never interrupt</b><span>No hitches, no waiting screens. Immersion is the feature.</span></div></li>
       </ol>
     </section>
-
   </main>
 
-  <footer>
-    <span>Cuanto · 2026</span>
+  <footer class="mono">
+    <span>Cuanto: Countdown · for iPhone · MMXXVI</span>
     <nav>
-      <a href="../">Home</a>
+      <a href="../">Index</a>
       <a href="../inspiration/">Inspiration</a>
       <a href="../privacy/">Privacy</a>
     </nav>
