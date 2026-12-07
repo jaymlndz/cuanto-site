@@ -537,7 +537,7 @@
   c.className = "grain"; c.setAttribute("aria-hidden", "true");
   old.replaceWith(c);
   const g = c.getContext("2d");
-  const S = 2; // css px per static pixel
+  const S = 1; // css px per static pixel
   const frames = [];
   let w = 0, h = 0;
   const build = () => {

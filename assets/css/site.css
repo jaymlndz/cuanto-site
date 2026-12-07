@@ -34,7 +34,7 @@ a { color: inherit; text-decoration: none; }
 ::selection { background: var(--ink); color: var(--paper); }
 
 /* ---------- grain ---------- */
-.grain { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 30; pointer-events: none; opacity: .32; mix-blend-mode: overlay; image-rendering: pixelated; }
+.grain { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 30; pointer-events: none; opacity: .12; mix-blend-mode: overlay; image-rendering: pixelated; }
 
 main { position: relative; z-index: 2; }
 section { position: relative; padding-left: var(--x); padding-right: var(--x); }
